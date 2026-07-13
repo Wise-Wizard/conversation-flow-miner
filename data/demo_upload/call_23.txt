@@ -1,0 +1,14 @@
+Rep: Thanks for holding, you're through to SwiftNet support, Sam here. What seems to be the trouble?
+Customer: Hi, my WiFi keeps dropping out and I can't get online.
+Rep: Let me pull up your account. Could you give me your postcode and the name on the account?
+Customer: Yes, my account number is 4471902 and the postcode is BR3 4QT.
+Rep: Perfect, thank you. Can you describe exactly what you're seeing?
+Customer: I get a connection for a minute then it drops again, over and over.
+Rep: Let me check the status of your line and the exchange, one moment.
+Customer: Sure, take your time.
+Rep: Please restart your router by unplugging it, waiting a moment, and plugging it back in.
+Customer: I've done that, it's powering back up now.
+Rep: It should reconnect shortly — can you check if your devices can reach the internet now?
+Customer: It's working, the light is green and pages are loading. Thanks!
+Rep: Happy to help. Anything further today?
+Customer: Nope, all good now. Thanks again, goodbye.

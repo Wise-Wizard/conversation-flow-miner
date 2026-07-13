@@ -1,0 +1,16 @@
+Agent: SwiftNet support, this is Meera. How can I help?
+Caller: Yeah hi, my internet's been down since this morning.
+Agent: Let me pull up your account. Could you give me your postcode and the name on the account?
+Caller: It's account 6690455, phone number ends in 8842.
+Agent: Thanks, I've verified the account. Can you tell me a bit more about what's happening?
+Caller: The broadband light is flashing red and nothing will load.
+Caller: I want to end my service and switch to another provider.
+Agent: No problem, I can arrange that. You'll need a switching code, which I can generate for you now.
+Agent: I'll do a remote test on the line to see what's going on.
+Caller: Okay, go ahead.
+Agent: The line looks stable, so let's power-cycle the router. Please unplug it, wait ten seconds, and plug it back in.
+Caller: Okay it's rebooting, I can see the lights flashing.
+Agent: Once the WiFi light is steady, try browsing and tell me if it works.
+Caller: Yes, everything's connecting again now, great.
+Agent: Happy to help. Anything further today?
+Caller: Nope, all good now. Thanks again, goodbye.

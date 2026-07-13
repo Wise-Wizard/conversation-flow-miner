@@ -1,0 +1,16 @@
+Agent: Hello and thanks for calling SwiftNet, my name is Adam. How may I assist you today?
+Caller: Hi there, my internet has completely stopped working.
+Agent: Happy to look into it. Can you confirm the account holder's name and your phone number please?
+Caller: Sure, it's under John Miller, 14 Ashwood Road.
+Agent: Great, you're verified. When did you first notice the problem?
+Caller: The router lights are on but none of my devices can connect to the internet.
+Caller: Also, I was charged twice on my last statement, can you sort that out?
+Agent: I do see a duplicate charge there. I'll raise a refund for the extra payment, it'll be back within five working days.
+Agent: Okay, I'm running diagnostics on your broadband line right now.
+Caller: No worries, I'll hold.
+Agent: I'd like you to restart the router — switch it off at the wall, count to twenty, then switch it back on.
+Caller: Okay, I've unplugged it... and now I've plugged it back in.
+Agent: It should reconnect shortly — can you check if your devices can reach the internet now?
+Caller: Perfect, connection's back. Really appreciate it.
+Agent: Happy to help. Anything further today?
+Caller: No that's all, thank you very much. Bye.

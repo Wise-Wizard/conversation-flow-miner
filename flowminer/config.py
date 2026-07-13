@@ -78,7 +78,7 @@ class Settings(BaseSettings):
 
     def ensure_dirs(self) -> None:
         for d in (self.fm_data_dir, self.conversations_dir, self.cache_dir,
-                  self.transcript_cache_dir, self.fm_data_dir / "conversations" / "audio"):
+                  self.transcript_cache_dir):
             d.mkdir(parents=True, exist_ok=True)
 
 

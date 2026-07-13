@@ -1,0 +1,14 @@
+Support: Hello and thanks for calling SwiftNet, my name is Adam. How may I assist you today?
+Caller: Hi, my connection is really slow and keeps cutting off.
+Support: Let me pull up your account. Could you give me your postcode and the name on the account?
+Caller: Sure, it's under John Miller, 14 Ashwood Road.
+Support: Perfect, thank you. Can you describe exactly what you're seeing?
+Caller: The broadband light is flashing red and nothing will load.
+Support: I'm going to check the line from our end now, please bear with me.
+Caller: No worries, I'll hold.
+Support: Please restart your router by unplugging it, waiting a moment, and plugging it back in.
+Caller: Done, it's restarting now, the lights are coming back on.
+Support: Once the WiFi light is steady, try browsing and tell me if it works.
+Caller: Perfect, connection's back. Really appreciate it.
+Support: Glad that's sorted. Anything else before I let you go?
+Caller: No, that's everything. Thanks for your help, goodbye.

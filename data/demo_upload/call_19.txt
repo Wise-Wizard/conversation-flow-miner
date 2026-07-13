@@ -1,0 +1,16 @@
+Rep: Hello and thanks for calling SwiftNet, my name is Adam. How may I assist you today?
+Caller: Hello, I'm having trouble with my broadband connection.
+Rep: Happy to look into it. Can you confirm the account holder's name and your phone number please?
+Caller: My account number is 5582013 and my date of birth is the third of May.
+Rep: Lovely, verified. So tell me what the issue is exactly.
+Caller: The router lights are on but none of my devices can connect to the internet.
+Caller: While I've got you — why has my bill gone up by fifteen pounds this month?
+Rep: I can see a promotional discount expired last month, which is why the price increased. I can look at current offers for you.
+Rep: Okay, I'm running diagnostics on your broadband line right now.
+Caller: Okay, no problem, I'll wait.
+Rep: Let's reboot the hub. Pull the power cable out, wait thirty seconds, then reconnect it.
+Caller: Right, I've switched it off and on again.
+Rep: Once the WiFi light is steady, try browsing and tell me if it works.
+Caller: Yes! It's working now, the page loaded straight away. Thank you so much.
+Rep: Perfect. Was there anything else I could do for you?
+Caller: Nope, all good now. Thanks again, goodbye.

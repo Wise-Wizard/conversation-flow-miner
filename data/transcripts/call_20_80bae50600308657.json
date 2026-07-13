@@ -1,0 +1,70 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Thanks for holding. You're through to Swiftnet support. Sam here. What seems to be the trouble?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi there. My internet has completely stopped working."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'm sorry to hear that. Can I take your full name and the first line of your address to verify the account?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yes. My account number is 4,471,902 and the postcode is BR34QT."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Thank you."
+  },
+  {
+    "speaker": "agent",
+    "text": "Can you describe exactly what you're seeing?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Web pages just time out and video calls keep freezing."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me run a quick line test on your connection. This will take about 30 seconds."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. Go ahead."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'd like you to restart the router. Switch it off at the wall. Count to 20. Then switch it back on."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. I've unplugged it. And now I've plugged it back in."
+  },
+  {
+    "speaker": "agent",
+    "text": "The lights should go solid green in a minute."
+  },
+  {
+    "speaker": "agent",
+    "text": "Can you try loading a website now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Brilliant."
+  },
+  {
+    "speaker": "customer",
+    "text": "I'm back online. That did the trick."
+  },
+  {
+    "speaker": "agent",
+    "text": "Happy to help. Anything further today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "No, thanks. You've been great. Take care. Bye."
+  }
+]
