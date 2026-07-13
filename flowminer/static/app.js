@@ -35,13 +35,14 @@ function renderFileList() {
 }
 
 // ---- Actions ---------------------------------------------------------------
-$("#sampleBtn").addEventListener("click", loadSample);
+$("#sampleBtn").addEventListener("click", () => loadSample("/api/sample", "Loading text sample…"));
+$("#sampleAudioBtn").addEventListener("click", () => loadSample("/api/sample-audio", "Loading voice sample (transcribed from 16 MP3s)…"));
 analyzeBtn.addEventListener("click", analyzeUploads);
 
-async function loadSample() {
-  showStatus("Loading pre-analyzed sample dataset…");
+async function loadSample(url, msg) {
+  showStatus(msg);
   try {
-    const res = await fetch("/api/sample");
+    const res = await fetch(url);
     if (!res.ok) throw new Error(await res.text());
     render(await res.json());
   } catch (err) {
@@ -87,9 +88,16 @@ function render(result) {
   renderEdges(result.edges);
 
   const m = result.metrics;
+  let src;
+  if (result.audio_count && result.text_count) {
+    src = `🎙 ${result.audio_count} voice + 📄 ${result.text_count} text files`;
+  } else if (result.audio_count) {
+    src = `🎙 transcribed from ${result.audio_count} voice files`;
+  } else {
+    src = `📄 ${result.text_count || m.conversation_count} text transcripts`;
+  }
   $("#datasetSummary").textContent =
-    `${m.conversation_count} conversations · ${m.turn_count} turns · ` +
-    `${m.used_gemini ? "Gemini analysis" : "offline analysis"}`;
+    `${src} · ${m.turn_count} turns · ${m.used_gemini ? "Gemini" : "offline"} analysis`;
   $("#flowSummary").textContent = `${result.steps.length} steps`;
   $("#edgeSummary").textContent = `${result.edges.length} distinct edge cases`;
   window.scrollTo({ top: $("#results").offsetTop - 70, behavior: "smooth" });

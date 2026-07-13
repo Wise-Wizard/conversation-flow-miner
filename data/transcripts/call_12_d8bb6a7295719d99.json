@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Swiftnet support. This is Mira. How can I help?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi. My connection is really slow and keeps cutting off."
+  },
+  {
+    "speaker": "agent",
+    "text": "No problem. For security, may I have your account number and date of birth, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "The post code is EC17AB and it's under Sarah Thompson."
+  },
+  {
+    "speaker": "agent",
+    "text": "Great. You're verified. When did you first notice the problem?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Web pages just time out and video calls keep freezing."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'm going to check the line from our end now. Please bear with me."
+  },
+  {
+    "speaker": "customer",
+    "text": "All right. Thanks."
+  },
+  {
+    "speaker": "agent",
+    "text": "The line looks stable. So let's power cycle the router. Please unplug it. Wait 10 seconds. And plug it back in."
+  },
+  {
+    "speaker": "customer",
+    "text": "Right. I've switched it off and on again."
+  },
+  {
+    "speaker": "agent",
+    "text": "It should reconnect shortly. Can you check if your devices can reach the internet now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect. Connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Wonderful. Is there anything else I can help you with today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "That's all I needed. Cheers. Bye-bye."
+  }
+]

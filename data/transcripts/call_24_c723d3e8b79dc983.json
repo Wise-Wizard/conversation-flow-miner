@@ -1,0 +1,62 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Swiftnet support. This is Mira. How can I help?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yeah, hi. My internet's been down since this morning."
+  },
+  {
+    "speaker": "agent",
+    "text": "Sure. I can help with that. Could you confirm your account number or the postcode on the account, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "My account number is 5,582,013, and my date of birth is the 3rd of May."
+  },
+  {
+    "speaker": "agent",
+    "text": "Lovely. Verified. So tell me what the issue is exactly."
+  },
+  {
+    "speaker": "customer",
+    "text": "I get a connection for a minute, then it drops again, over and over."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'll do a remote test on the line to see what's going on. No worries."
+  },
+  {
+    "speaker": "customer",
+    "text": "I'll hold."
+  },
+  {
+    "speaker": "agent",
+    "text": "Can you turn the router off and on again for me? Leave it off for about 15 seconds."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. I've unplugged it. And now I've plugged it back in."
+  },
+  {
+    "speaker": "agent",
+    "text": "The lights should go solid green in a minute. Can you try loading a website now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect. Connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Was there anything else I could do for you?"
+  },
+  {
+    "speaker": "customer",
+    "text": "No. That's everything. Thanks for your help."
+  },
+  {
+    "speaker": "agent",
+    "text": "Goodbye."
+  }
+]

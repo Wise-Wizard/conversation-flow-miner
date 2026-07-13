@@ -1,0 +1,205 @@
+{
+  "steps": [
+    {
+      "order": 0,
+      "name": "Call opening",
+      "initiator": "agent",
+      "agent_verbatim": "Hello, and thanks for calling Swiftnet. My name is Adam. How may I assist you today?",
+      "customer_verbatim": "Hello. I'm having trouble with my broadband connection.",
+      "agent_provenance": {
+        "conversation_id": "call_25",
+        "turn_idx": 0
+      },
+      "customer_provenance": {
+        "conversation_id": "call_25",
+        "turn_idx": 1
+      },
+      "coverage": 1.0,
+      "occurrences": 28
+    },
+    {
+      "order": 1,
+      "name": "Account verification",
+      "initiator": "agent",
+      "agent_verbatim": "Sure. I can help with that. Could you confirm your account number or the postcode on the account, please?",
+      "customer_verbatim": "My account number is 5,582,013, and my date of birth is the 3rd of May.",
+      "agent_provenance": {
+        "conversation_id": "call_24",
+        "turn_idx": 2
+      },
+      "customer_provenance": {
+        "conversation_id": "call_24",
+        "turn_idx": 3
+      },
+      "coverage": 1.0,
+      "occurrences": 28
+    },
+    {
+      "order": 2,
+      "name": "Describe problem",
+      "initiator": "agent",
+      "agent_verbatim": "Lovely. Verified. So tell me what the issue is exactly.",
+      "customer_verbatim": "Web pages just time out and video calls keep freezing.",
+      "agent_provenance": {
+        "conversation_id": "call_18",
+        "turn_idx": 4
+      },
+      "customer_provenance": {
+        "conversation_id": "call_18",
+        "turn_idx": 5
+      },
+      "coverage": 1.0,
+      "occurrences": 28
+    },
+    {
+      "order": 3,
+      "name": "Checking line",
+      "initiator": "agent",
+      "agent_verbatim": "Let me check the status of your line and the exchange. One moment.",
+      "customer_verbatim": "No worries. I'll hold.",
+      "agent_provenance": {
+        "conversation_id": "call_03",
+        "turn_idx": 6
+      },
+      "customer_provenance": {
+        "conversation_id": "call_03",
+        "turn_idx": 7
+      },
+      "coverage": 0.9286,
+      "occurrences": 26
+    },
+    {
+      "order": 4,
+      "name": "Restart router",
+      "initiator": "agent",
+      "agent_verbatim": "Can you turn the router off and on again for me? Leave it off for about 15 seconds.",
+      "customer_verbatim": "Okay. I've unplugged it. And now I've plugged it back in.",
+      "agent_provenance": {
+        "conversation_id": "call_01",
+        "turn_idx": 8
+      },
+      "customer_provenance": {
+        "conversation_id": "call_01",
+        "turn_idx": 9
+      },
+      "coverage": 1.0,
+      "occurrences": 28
+    },
+    {
+      "order": 5,
+      "name": "Confirm resolution",
+      "initiator": "agent",
+      "agent_verbatim": "That should do it. Are you able to get online now?",
+      "customer_verbatim": "Perfect. Connection's back. Really appreciate it.",
+      "agent_provenance": {
+        "conversation_id": "call_27",
+        "turn_idx": 10
+      },
+      "customer_provenance": {
+        "conversation_id": "call_27",
+        "turn_idx": 11
+      },
+      "coverage": 1.0,
+      "occurrences": 28
+    },
+    {
+      "order": 6,
+      "name": "Call closing",
+      "initiator": "agent",
+      "agent_verbatim": "Great to hear. Is there anything else you need?",
+      "customer_verbatim": "No. That's everything. Thanks for your help. Goodbye.",
+      "agent_provenance": {
+        "conversation_id": "call_05",
+        "turn_idx": 12
+      },
+      "customer_provenance": {
+        "conversation_id": "call_05",
+        "turn_idx": 13
+      },
+      "coverage": 1.0,
+      "occurrences": 28
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_1",
+      "name": "Service cancellation",
+      "question": "",
+      "answer": "I'm sorry to hear that. I can start a cancellation. But there's a 30-day notice period. Would you like me to note the request?",
+      "question_provenance": null,
+      "answer_provenance": {
+        "conversation_id": "call_07",
+        "turn_idx": 6
+      },
+      "frequency": 2,
+      "source_conversations": [
+        "call_07",
+        "call_08"
+      ]
+    },
+    {
+      "id": "edge_2",
+      "name": "Process refund",
+      "question": "Okay.",
+      "answer": "I do see a duplicate charge there. I'll raise a refund for the extra payment. It'll be back within five working days.",
+      "question_provenance": {
+        "conversation_id": "call_04",
+        "turn_idx": 7
+      },
+      "answer_provenance": {
+        "conversation_id": "call_04",
+        "turn_idx": 6
+      },
+      "frequency": 1,
+      "source_conversations": [
+        "call_04"
+      ]
+    },
+    {
+      "id": "edge_3",
+      "name": "Router status",
+      "question": "",
+      "answer": "The lights should go solid green in a minute.",
+      "question_provenance": null,
+      "answer_provenance": {
+        "conversation_id": "call_20",
+        "turn_idx": 11
+      },
+      "frequency": 1,
+      "source_conversations": [
+        "call_20"
+      ]
+    },
+    {
+      "id": "edge_4",
+      "name": "Verification complete",
+      "question": "",
+      "answer": "Lovely. Verified.",
+      "question_provenance": null,
+      "answer_provenance": {
+        "conversation_id": "call_08",
+        "turn_idx": 6
+      },
+      "frequency": 1,
+      "source_conversations": [
+        "call_08"
+      ]
+    }
+  ],
+  "metrics": {
+    "main_flow_coverage": 1.0,
+    "main_flow_turn_coverage": 0.9782,
+    "edge_coverage": 1.0,
+    "redundancy_score": 0.125,
+    "grounding_ok": true,
+    "grounding_offenders": [],
+    "conversation_count": 28,
+    "turn_count": 431,
+    "used_gemini": true,
+    "target_main_flow_coverage": 0.95,
+    "target_edge_coverage": 0.75
+  },
+  "domain_hint": "",
+  "audio_count": 28,
+  "text_count": 0
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Hello and thanks for calling Swiftnet. My name is Adam. How may I assist you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi. My Wi-Fi keeps dropping out and I can't get online."
+  },
+  {
+    "speaker": "agent",
+    "text": "No problem. For security. May I have your account number and date of birth, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yes. My account number is 4,471,902 and the postcode is BR34QT."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Thank you. Can you describe exactly what you're seeing?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Web pages just time out and video calls keep freezing. I think there's a fault with the line outside. Can someone come and look?"
+  },
+  {
+    "speaker": "agent",
+    "text": "That's possible. I'll arrange for an engineer to inspect the external line. Would a morning or afternoon appointment suit you better? Let me check the status of your line and the exchange. One moment."
+  },
+  {
+    "speaker": "customer",
+    "text": "No worries. I'll hold."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'd like you to restart the router. Switch it off at the wall. Count to 20. Then switch it back on."
+  },
+  {
+    "speaker": "customer",
+    "text": "Right. I've switched it off and on again."
+  },
+  {
+    "speaker": "agent",
+    "text": "Once the Wi-Fi light is steady. Try browsing and tell me if it works."
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect. Connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Was there anything else I could do for you?"
+  },
+  {
+    "speaker": "customer",
+    "text": "No, that's all. Thank you very much. Bye."
+  }
+]

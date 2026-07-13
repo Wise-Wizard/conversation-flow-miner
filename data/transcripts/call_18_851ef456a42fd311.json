@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Hello and thanks for calling Swiftnet. My name is Adam. How may I assist you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yeah, hi. My internet's been down since this morning."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me pull up your account. Could you give me your post code and the name on the account?"
+  },
+  {
+    "speaker": "customer",
+    "text": "The post code is EC17AB and it's under Sarah Thompson."
+  },
+  {
+    "speaker": "agent",
+    "text": "Lovely. Verified. So tell me what the issue is exactly."
+  },
+  {
+    "speaker": "customer",
+    "text": "Web pages just time out and video calls keep freezing."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me check the status of your line and the exchange. One moment."
+  },
+  {
+    "speaker": "customer",
+    "text": "No worries. I'll hold."
+  },
+  {
+    "speaker": "agent",
+    "text": "Can you turn the router off and on again for me? Leave it off for about 15 seconds."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay, it's rebooting. I can see the lights flashing."
+  },
+  {
+    "speaker": "agent",
+    "text": "That should do it. Are you able to get online now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yes. Everything's connecting again now."
+  },
+  {
+    "speaker": "agent",
+    "text": "Great. Glad that's sorted. Anything else before I let you go?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Nope. All good now. Thanks again. Goodbye."
+  }
+]

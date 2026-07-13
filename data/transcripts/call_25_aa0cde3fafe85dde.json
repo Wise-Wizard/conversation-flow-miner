@@ -1,0 +1,62 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Hello, and thanks for calling Swiftnet. My name is Adam. How may I assist you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hello. I'm having trouble with my broadband connection."
+  },
+  {
+    "speaker": "agent",
+    "text": "Happy to look into it. Can you confirm the account holder's name and your phone number, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "My account number is 5,582,013, and my date of birth is the 3rd of May."
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks. I've verified the account. Can you tell me a bit more about what's happening?"
+  },
+  {
+    "speaker": "customer",
+    "text": "The broadband light is flashing red and nothing will load. I'm relocating in three weeks. How do I move my service to the new address?"
+  },
+  {
+    "speaker": "agent",
+    "text": "I can set up a house move for you. There may be a small activation fee at the new property, and we'll keep your package the same. Let me check the status of your line and the exchange. One moment."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. Go ahead."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'd like you to restart the router. Switch it off at the wall. Count to 20, then switch it back on."
+  },
+  {
+    "speaker": "customer",
+    "text": "Right. I've switched it off and on again. The light should go solid green in a minute."
+  },
+  {
+    "speaker": "agent",
+    "text": "Can you try loading a website now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "It's working. The light is green and pages are loading. Thanks."
+  },
+  {
+    "speaker": "agent",
+    "text": "Glad that's sorted. Anything else before I let you go?"
+  },
+  {
+    "speaker": "customer",
+    "text": "No thanks. You've been great. Take care."
+  },
+  {
+    "speaker": "agent",
+    "text": "Bye."
+  }
+]

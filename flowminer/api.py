@@ -20,6 +20,7 @@ from flowminer.config import settings
 app = FastAPI(title="Conversation Flow Miner", version="0.1.0")
 
 _STATIC_DIR = Path(__file__).resolve().parent / "static"
+_DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
 @app.get("/healthz")
@@ -27,19 +28,30 @@ def healthz():
     return {"status": "ok", "has_gemini": settings.has_gemini}
 
 
-@app.get("/api/sample")
-def api_sample():
-    """Return the committed, precomputed analysis of the bundled dataset."""
-    path = settings.analysis_cache_path
-    if path.exists():
-        return JSONResponse(json.loads(path.read_text()))
-    # Fallback: compute on the fly from the sample dir (offline, deterministic).
+def _serve_or_compute(cache_path: Path, source_dir: Path, what: str):
+    """Serve a committed precomputed analysis, else compute it offline on the fly."""
+    if cache_path.exists():
+        return JSONResponse(json.loads(cache_path.read_text()))
     from flowminer.ingest import load_directory
     from flowminer.pipeline import analyze
-    convs = load_directory(settings.conversations_dir)
+    convs = load_directory(source_dir)
     if not convs:
-        raise HTTPException(404, "No sample dataset found. Run scripts.generate_dataset.")
+        raise HTTPException(404, f"No {what} found.")
     return JSONResponse(json.loads(analyze(convs, allow_gemini=False).model_dump_json()))
+
+
+@app.get("/api/sample")
+def api_sample():
+    """Precomputed analysis of the bundled TEXT dataset (28 calls)."""
+    return _serve_or_compute(
+        settings.analysis_cache_path, settings.conversations_dir, "text sample")
+
+
+@app.get("/api/sample-audio")
+def api_sample_audio():
+    """Precomputed analysis of the bundled VOICE dataset (16 calls, transcribed)."""
+    return _serve_or_compute(
+        _DATA_DIR / "analysis_audio.json", _DATA_DIR / "sample_audio", "voice sample")
 
 
 @app.post("/api/analyze")

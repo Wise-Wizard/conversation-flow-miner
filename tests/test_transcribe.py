@@ -6,7 +6,7 @@ import pytest
 from flowminer.ingest import load_conversation
 
 ROOT = Path(__file__).resolve().parent.parent
-AUDIO = ROOT / "data" / "audio_src" / "call_01.mp3"
+AUDIO = ROOT / "data" / "sample_audio" / "call_01.mp3"
 
 
 @pytest.mark.skipif(not AUDIO.exists(), reason="demo audio not generated")

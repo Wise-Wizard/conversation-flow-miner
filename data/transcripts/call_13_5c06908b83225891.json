@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Hello and thanks for calling Swiftnet. My name is Adam. How may I assist you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi. My Wi-Fi keeps dropping out and I can't get online."
+  },
+  {
+    "speaker": "agent",
+    "text": "Happy to look into it. Can you confirm the account holder's name and your phone number, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "The postcode is EC17AB and it's under Sarah Thompson."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Thank you. Can you describe exactly what you're seeing?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Web pages just time out and video calls keep freezing. This is the third time this week. I want to make a formal complaint and speak to a manager."
+  },
+  {
+    "speaker": "agent",
+    "text": "I completely understand your frustration. I'm logging a formal complaint now and a team leader will call you back within 24 hours. Let me check the status of your line and the exchange."
+  },
+  {
+    "speaker": "customer",
+    "text": "One moment. No worries. I'll hold."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let's reboot the hub. Pull the power cable out."
+  },
+  {
+    "speaker": "customer",
+    "text": "Wait 30 seconds. Then reconnect it. Done. It's restarting now. The lights are coming back on."
+  },
+  {
+    "speaker": "agent",
+    "text": "Give it a moment to reconnect. Then let me know if you're back online."
+  },
+  {
+    "speaker": "customer",
+    "text": "Brilliant. I'm back online. That did the trick."
+  },
+  {
+    "speaker": "agent",
+    "text": "Great to hear. Is there anything else you need?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Nope. All good now. Thanks again. Goodbye."
+  }
+]

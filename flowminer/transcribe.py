@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import time
 from pathlib import Path
 
 from flowminer.config import settings
@@ -60,22 +61,32 @@ def transcribe_audio(path: str | Path) -> list[Turn]:
 
     import google.generativeai as genai
 
+    keys = [k for k in (settings.google_api_key, settings.google_api_key_fallback) if k]
     last_err = None
-    for key in (settings.google_api_key, settings.google_api_key_fallback):
-        if not key:
+    # A few attempts over both keys with exponential backoff, so a batch of 10-20
+    # files survives the free-tier per-minute rate limit instead of failing.
+    for attempt in range(4):
+        for key in keys:
+            try:
+                genai.configure(api_key=key)
+                model = genai.GenerativeModel(settings.fm_smart_model)
+                uploaded = genai.upload_file(str(path))
+                resp = model.generate_content([_PROMPT, uploaded])
+                text = resp.text
+                start, end = text.find("["), text.rfind("]")
+                payload = json.loads(text[start:end + 1])
+                cache.write_text(json.dumps(payload, indent=2))
+                return _turns_from_payload(payload)
+            except Exception as e:
+                last_err = e
+                msg = str(e).lower()
+                rate_limited = "429" in msg or "quota" in msg or "rate" in msg
+                if not rate_limited:
+                    break  # a non-quota error won't be fixed by waiting; try next key
+        else:
+            # both keys rate-limited -> back off and retry
+            time.sleep(2 ** attempt * 5)
             continue
-        try:
-            genai.configure(api_key=key)
-            model = genai.GenerativeModel(settings.fm_smart_model)
-            uploaded = genai.upload_file(str(path))
-            resp = model.generate_content([_PROMPT, uploaded])
-            text = resp.text
-            start = text.find("[")
-            end = text.rfind("]")
-            payload = json.loads(text[start:end + 1])
-            cache.write_text(json.dumps(payload, indent=2))
-            return _turns_from_payload(payload)
-        except Exception as e:  # try next key, else raise
-            last_err = e
-            continue
+        # broke out on a hard error with the current key set; try backoff once more
+        time.sleep(2 ** attempt)
     raise RuntimeError(f"Transcription failed for {path.name}: {last_err}")

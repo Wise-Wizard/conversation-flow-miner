@@ -1,0 +1,62 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Thanks for holding."
+  },
+  {
+    "speaker": "agent",
+    "text": "You're through to Swiftnet support. Sam here. What seems to be the trouble?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi. My Wi-Fi keeps dropping out and I can't get online."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me pull up your account. Could you give me your post code and the name on the account?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yes. My account number is 4,471,902 and the post code is BR34QT."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Thank you. Can you describe exactly what you're seeing?"
+  },
+  {
+    "speaker": "customer",
+    "text": "I get a connection for a minute, then it drops again. Over and over."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me check the status of your line and the exchange. One moment."
+  },
+  {
+    "speaker": "customer",
+    "text": "Sure. Take your time."
+  },
+  {
+    "speaker": "agent",
+    "text": "Please restart your router by unplugging it. Waiting a moment, and plugging it back in."
+  },
+  {
+    "speaker": "customer",
+    "text": "I've done that. It's powering back up now."
+  },
+  {
+    "speaker": "agent",
+    "text": "It should reconnect shortly. Can you check if your devices can reach the internet now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "It's working! The light is green and pages are loading. Thanks."
+  },
+  {
+    "speaker": "agent",
+    "text": "Happy to help. Anything further today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Nope. All good now. Thanks again. Goodbye."
+  }
+]

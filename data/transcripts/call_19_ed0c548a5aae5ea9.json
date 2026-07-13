@@ -1,0 +1,62 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Hello and thanks for calling Swiftnet. My name is Adam. How may I assist you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hello. I'm having trouble with my broadband connection."
+  },
+  {
+    "speaker": "agent",
+    "text": "Happy to look into it. Can you confirm the account holder's name and your phone number, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "My account number is 5,582,013 and my date of birth is the 3rd of May."
+  },
+  {
+    "speaker": "agent",
+    "text": "Lovely. Verified. So, tell me what the issue is exactly."
+  },
+  {
+    "speaker": "customer",
+    "text": "The router lights are on, but none of my devices can connect to the internet. While I've got you, why has my bill gone up by 15 pounds this month?"
+  },
+  {
+    "speaker": "agent",
+    "text": "I can see a promotional discount expired last month, which is why the price increased. I can look at current offers for you. Okay. I'm running diagnostics on your broadband line right now."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. No problem. I'll wait."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let's reboot the hub. Pull the power cable out. Wait 30 seconds. Then reconnect it."
+  },
+  {
+    "speaker": "customer",
+    "text": "Right. I've switched it off and on again."
+  },
+  {
+    "speaker": "agent",
+    "text": "Once the Wi-Fi light is steady, try browsing and tell me if it works."
+  },
+  {
+    "speaker": "customer",
+    "text": "Yes. It's working now. The page loaded straight away. Thank you so much."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Was there anything else I could do for you?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Nope. All good now. Thanks again."
+  },
+  {
+    "speaker": "agent",
+    "text": "Goodbye."
+  }
+]

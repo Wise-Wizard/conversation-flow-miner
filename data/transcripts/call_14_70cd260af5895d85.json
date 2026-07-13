@@ -1,0 +1,70 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Hello and thanks for calling Swiftnet. My name is Adam. How may I assist you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi. My connection is really slow and keeps cutting off."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me pull up your account. Could you give me your post code and the name on the account?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Sure. It's under John Miller."
+  },
+  {
+    "speaker": "customer",
+    "text": "14 Ashwood Road."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Thank you. Can you describe exactly what you're seeing?"
+  },
+  {
+    "speaker": "customer",
+    "text": "The broadband light is flashing red and nothing will load."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'm going to check the line from our end now. Please bear with me."
+  },
+  {
+    "speaker": "customer",
+    "text": "No worries. I'll hold."
+  },
+  {
+    "speaker": "agent",
+    "text": "Please restart your router by unplugging it."
+  },
+  {
+    "speaker": "customer",
+    "text": "Waiting a moment. And plugging it back in."
+  },
+  {
+    "speaker": "customer",
+    "text": "Done. It's restarting now."
+  },
+  {
+    "speaker": "customer",
+    "text": "The lights are coming back on."
+  },
+  {
+    "speaker": "agent",
+    "text": "Once the Wi-Fi light is steady. Try browsing and tell me if it works."
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect. Connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Glad that's sorted. Anything else before I let you go?"
+  },
+  {
+    "speaker": "customer",
+    "text": "No. That's everything. Thanks for your help. Goodbye."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Thank you for calling Swiftnet broadband support. My name is Ravi. How can I help you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi. My Wi-Fi keeps dropping out and I can't get online."
+  },
+  {
+    "speaker": "agent",
+    "text": "No problem. For security, may I have your account number and date of birth, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Sure. It's under John Miller."
+  },
+  {
+    "speaker": "customer",
+    "text": "14 Ashwood Road."
+  },
+  {
+    "speaker": "agent",
+    "text": "Lovely. Verified. So tell me what the issue is exactly."
+  },
+  {
+    "speaker": "customer",
+    "text": "It was fine last night, but this morning there's no connection at all."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'll do a remote test on the line to see what's going on."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. Go ahead."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let's reboot the hub. Pull the power cable out. Wait 30 seconds. Then reconnect it."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. I've unplugged it. And now I've plugged it back in."
+  },
+  {
+    "speaker": "agent",
+    "text": "The lights should go solid green in a minute. Can you try loading a website now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yes. It's working now. The page loaded straight away. Thank you so much."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Was there anything else I could do for you?"
+  },
+  {
+    "speaker": "customer",
+    "text": "That's all I needed. Cheers. Bye-bye."
+  }
+]

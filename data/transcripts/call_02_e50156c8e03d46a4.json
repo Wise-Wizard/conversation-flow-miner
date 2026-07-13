@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Thanks for holding. You're through to Swiftnet support. Sam here. What seems to be the trouble?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi. My Wi-Fi keeps dropping out and I can't get online."
+  },
+  {
+    "speaker": "agent",
+    "text": "Happy to look into it. Can you confirm the account holder's name and your phone number, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "My account number is 5,582,013, and my date of birth is the 3rd of May."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Thank you. Can you describe exactly what you're seeing?"
+  },
+  {
+    "speaker": "customer",
+    "text": "The broadband light is flashing red and nothing will load."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'll do a remote test on the line to see what's going on."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. Go ahead."
+  },
+  {
+    "speaker": "agent",
+    "text": "The line looks stable. So let's power cycle the router. Please unplug it. Wait 10 seconds. And plug it back in."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. I've unplugged it. And now I've plugged it back in."
+  },
+  {
+    "speaker": "agent",
+    "text": "It should reconnect shortly. Can you check if your devices can reach the internet now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yes. Everything's connecting again now."
+  },
+  {
+    "speaker": "agent",
+    "text": "Great. Glad that's sorted. Anything else before I let you go?"
+  },
+  {
+    "speaker": "customer",
+    "text": "No, that's all. Thank you very much. Bye."
+  }
+]

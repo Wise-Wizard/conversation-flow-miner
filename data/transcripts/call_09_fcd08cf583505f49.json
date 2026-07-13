@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Thanks for holding. You're through to Swiftnet support. Sam here. What seems to be the trouble?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yeah, hi. My internet's been down since this morning."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'm sorry to hear that. Can I take your full name and the first line of your address to verify the account?"
+  },
+  {
+    "speaker": "customer",
+    "text": "My account number is 5,582,013 and my date of birth is the 3rd of May."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Thank you. Can you describe exactly what you're seeing?"
+  },
+  {
+    "speaker": "customer",
+    "text": "I get a connection for a minute, then it drops again. Over and over."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me check the status of your line and the exchange. One moment."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. No problem. I'll wait."
+  },
+  {
+    "speaker": "agent",
+    "text": "The line looks stable. So let's power cycle the router. Please unplug it. Wait 10 seconds. And plug it back in."
+  },
+  {
+    "speaker": "customer",
+    "text": "Right. I've switched it off and on again."
+  },
+  {
+    "speaker": "agent",
+    "text": "Once the Wi-Fi light is steady, try browsing and tell me if it works."
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect. Connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Happy to help. Anything further today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "That's all I needed. Cheers. Bye-bye."
+  }
+]

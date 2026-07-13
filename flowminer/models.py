@@ -89,3 +89,5 @@ class AnalysisResult(BaseModel):
     edges: list[EdgeCase]
     metrics: Metrics
     domain_hint: str = ""           # e.g. inferred subject of the calls (display only)
+    audio_count: int = 0            # source files that were voice recordings (transcribed)
+    text_count: int = 0             # source files that were text transcripts

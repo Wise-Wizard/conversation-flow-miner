@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Thanks for holding. You're through to Swiftnet support. Sam here. What seems to be the trouble?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hello. I'm having trouble with my broadband connection."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me pull up your account. Could you give me your postcode and the name on the account?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yes. My account number is 4,471,902 and the postcode is BR34QT."
+  },
+  {
+    "speaker": "agent",
+    "text": "Great. You're verified. When did you first notice the problem?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Web pages just time out and video calls keep freezing."
+  },
+  {
+    "speaker": "agent",
+    "text": "Okay. I'm running diagnostics on your broadband line right now."
+  },
+  {
+    "speaker": "customer",
+    "text": "All right. Thanks."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let's reboot the hub. Pull the power cable out. Wait 30 seconds. Then reconnect it."
+  },
+  {
+    "speaker": "customer",
+    "text": "Done. It's restarting now. The lights are coming back on."
+  },
+  {
+    "speaker": "agent",
+    "text": "That should do it. Are you able to get online now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect. Connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Wonderful. Is there anything else I can help you with today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "That's all I needed. Cheers. Bye-bye."
+  }
+]

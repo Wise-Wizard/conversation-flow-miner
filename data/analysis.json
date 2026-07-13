@@ -262,5 +262,7 @@
     "target_main_flow_coverage": 0.95,
     "target_edge_coverage": 0.75
   },
-  "domain_hint": ""
+  "domain_hint": "",
+  "audio_count": 0,
+  "text_count": 28
 }

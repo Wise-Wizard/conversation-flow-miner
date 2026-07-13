@@ -1,0 +1,98 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Thank you for calling Swiftnet Broadband support."
+  },
+  {
+    "speaker": "agent",
+    "text": "My name is Ravi. How can I help you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hello. I'm having trouble with my broadband connection."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'm sorry to hear that."
+  },
+  {
+    "speaker": "agent",
+    "text": "Can I take your full name and the first line of your address to verify the account?"
+  },
+  {
+    "speaker": "customer",
+    "text": "My account number is 5,582,013, and my date of birth is the 3rd of May."
+  },
+  {
+    "speaker": "agent",
+    "text": "Lovely. Verified."
+  },
+  {
+    "speaker": "agent",
+    "text": "So tell me what the issue is exactly."
+  },
+  {
+    "speaker": "customer",
+    "text": "The router lights are on but none of my devices can connect to the internet."
+  },
+  {
+    "speaker": "agent",
+    "text": "Okay. I'm running diagnostics on your broadband line right now."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. No problem. I'll wait."
+  },
+  {
+    "speaker": "agent",
+    "text": "Can you turn the router off and on again for me?"
+  },
+  {
+    "speaker": "agent",
+    "text": "Leave it off for about 15 seconds."
+  },
+  {
+    "speaker": "customer",
+    "text": "I've done that."
+  },
+  {
+    "speaker": "customer",
+    "text": "It's powering back up now."
+  },
+  {
+    "speaker": "agent",
+    "text": "Give it a moment to reconnect."
+  },
+  {
+    "speaker": "agent",
+    "text": "Then let me know if you're back online."
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect."
+  },
+  {
+    "speaker": "customer",
+    "text": "Connection's back."
+  },
+  {
+    "speaker": "customer",
+    "text": "Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Glad that's sorted."
+  },
+  {
+    "speaker": "agent",
+    "text": "Anything else before I let you go?"
+  },
+  {
+    "speaker": "customer",
+    "text": "No, that's everything."
+  },
+  {
+    "speaker": "customer",
+    "text": "Thanks for your help. Goodbye."
+  }
+]

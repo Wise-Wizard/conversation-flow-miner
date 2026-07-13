@@ -1,0 +1,66 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Hello and thanks for calling Swiftnet. My name is Adam. How may I assist you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi there. My internet has completely stopped working."
+  },
+  {
+    "speaker": "agent",
+    "text": "Happy to look into it. Can you confirm the account holder's name and your phone number, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Sure. It's under John Miller. 14 Ashwood Road."
+  },
+  {
+    "speaker": "agent",
+    "text": "Great. You're verified. When did you first notice the problem?"
+  },
+  {
+    "speaker": "customer",
+    "text": "The router lights are on, but none of my devices can connect to the internet. Also, I was charged twice on my last statement. Can you sort that out?"
+  },
+  {
+    "speaker": "agent",
+    "text": "I do see a duplicate charge there. I'll raise a refund for the extra payment. It'll be back within five working days."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'm running diagnostics on your broadband line right now."
+  },
+  {
+    "speaker": "customer",
+    "text": "No worries. I'll hold."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'd like you to restart the router. Switch it off at the wall. Count to 20. Then switch it back on."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. I've unplugged it. And now I've plugged it back in."
+  },
+  {
+    "speaker": "agent",
+    "text": "It should reconnect shortly. Can you check if your devices can reach the internet now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect. Connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Happy to help. Anything further today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "No, that's all. Thank you very much. Bye."
+  }
+]

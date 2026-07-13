@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Swiftnet support. This is Mira. How can I help?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Yeah, hi. My internet's been down since this morning."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me pull up your account. Could you give me your post code and the name on the account?"
+  },
+  {
+    "speaker": "customer",
+    "text": "It's account 6,690,455. Phone number ends in 8842."
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks. I've verified the account. Can you tell me a bit more about what's happening?"
+  },
+  {
+    "speaker": "customer",
+    "text": "The broadband light is flashing red and nothing will load. I want to end my service and switch to another provider."
+  },
+  {
+    "speaker": "agent",
+    "text": "No problem. I can arrange that. You'll need a switching code. Which I can generate for you now. I'll do a remote test on the line to see what's going on."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay. Go ahead."
+  },
+  {
+    "speaker": "agent",
+    "text": "The line looks stable. So let's power cycle the router. Please unplug it. Wait 10 seconds. And plug it back in."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay, it's rebooting. I can see the lights flashing."
+  },
+  {
+    "speaker": "agent",
+    "text": "Once the Wi-Fi light is steady. Try browsing and tell me if it works."
+  },
+  {
+    "speaker": "customer",
+    "text": "Yes. Everything's connecting again now."
+  },
+  {
+    "speaker": "agent",
+    "text": "Great. Happy to help. Anything further today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Nope. All good now. Thanks again. Goodbye."
+  }
+]

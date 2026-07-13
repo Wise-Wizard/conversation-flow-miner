@@ -1,4 +1,4 @@
-.PHONY: install test precompute serve dataset audio clean
+.PHONY: install test precompute serve dataset audio-sample clean
 
 VENV=.venv
 PY=$(VENV)/bin/python
@@ -15,8 +15,8 @@ test:
 dataset:
 	$(PY) -m scripts.generate_dataset
 
-audio:
-	$(PY) -m scripts.make_demo_audio
+audio-sample:
+	$(PY) -m scripts.build_audio_sample
 
 precompute:
 	$(PY) -m scripts.precompute

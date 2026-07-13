@@ -1,0 +1,70 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Hello and thanks for calling Swiftnet. My name is Adam. How may I assist you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi. My connection is really slow and keeps cutting off."
+  },
+  {
+    "speaker": "agent",
+    "text": "Sure. I can help with that. Could you confirm your account number or the post code on the account, please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "My account number is 5,582,013 and my date of birth is the 3rd of May."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect. Thank you. Can you describe exactly what you're seeing?"
+  },
+  {
+    "speaker": "customer",
+    "text": "I get a connection for a minute, then it drops again. Over and over."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me check the status of your line and the exchange. One moment."
+  },
+  {
+    "speaker": "customer",
+    "text": "No worries. I'll hold."
+  },
+  {
+    "speaker": "agent",
+    "text": "Please restart your router by unplugging it."
+  },
+  {
+    "speaker": "customer",
+    "text": "Waiting a moment."
+  },
+  {
+    "speaker": "agent",
+    "text": "And plugging it back in."
+  },
+  {
+    "speaker": "customer",
+    "text": "Right. I've switched it off and on again. Once the Wi-Fi light is steady."
+  },
+  {
+    "speaker": "agent",
+    "text": "Try browsing and tell me if it works."
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect. Connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Glad that's sorted. Anything else before I let you go?"
+  },
+  {
+    "speaker": "customer",
+    "text": "That's all I needed. Cheers."
+  },
+  {
+    "speaker": "agent",
+    "text": "Bye bye."
+  }
+]
