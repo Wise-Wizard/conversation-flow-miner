@@ -1,0 +1,14 @@
+Support: SwiftNet support, this is Meera. How can I help?
+Caller: Yeah hi, my internet's been down since this morning.
+Support: Sure, I can help with that. Could you confirm your account number or the postcode on the account please?
+Caller: My account number is 5582013 and my date of birth is the third of May.
+Support: Lovely, verified. So tell me what the issue is exactly.
+Caller: I get a connection for a minute then it drops again, over and over.
+Support: I'll do a remote test on the line to see what's going on.
+Caller: No worries, I'll hold.
+Support: Can you turn the router off and on again for me? Leave it off for about fifteen seconds.
+Caller: Okay, I've unplugged it... and now I've plugged it back in.
+Support: The lights should go solid green in a minute. Can you try loading a website now?
+Caller: Perfect, connection's back. Really appreciate it.
+Support: Perfect. Was there anything else I could do for you?
+Caller: No, that's everything. Thanks for your help, goodbye.

@@ -1,0 +1,14 @@
+Support: Hello and thanks for calling SwiftNet, my name is Adam. How may I assist you today?
+Caller: Hi, my WiFi keeps dropping out and I can't get online.
+Support: Happy to look into it. Can you confirm the account holder's name and your phone number please?
+Caller: Yes, my account number is 4471902 and the postcode is BR3 4QT.
+Support: That's all confirmed. Walk me through what's going wrong.
+Caller: I get a connection for a minute then it drops again, over and over.
+Support: I'm going to check the line from our end now, please bear with me.
+Caller: Alright, thanks.
+Support: Can you turn the router off and on again for me? Leave it off for about fifteen seconds.
+Caller: Okay, I've unplugged it... and now I've plugged it back in.
+Support: That should do it. Are you able to get online now?
+Caller: Yes! It's working now, the page loaded straight away. Thank you so much.
+Support: Glad that's sorted. Anything else before I let you go?
+Caller: No thanks, you've been great. Take care, bye.

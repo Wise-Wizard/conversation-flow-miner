@@ -1,0 +1,16 @@
+Support: Hello and thanks for calling SwiftNet, my name is Adam. How may I assist you today?
+Caller: Hello, I'm having trouble with my broadband connection.
+Support: Happy to look into it. Can you confirm the account holder's name and your phone number please?
+Caller: My account number is 5582013 and my date of birth is the third of May.
+Support: Thanks, I've verified the account. Can you tell me a bit more about what's happening?
+Caller: The broadband light is flashing red and nothing will load.
+Caller: I'm relocating in three weeks, how do I move my service to the new address?
+Support: I can set up a house move for you. There may be a small activation fee at the new property, and we'll keep your package the same.
+Support: Let me check the status of your line and the exchange, one moment.
+Caller: Okay, go ahead.
+Support: I'd like you to restart the router — switch it off at the wall, count to twenty, then switch it back on.
+Caller: Right, I've switched it off and on again.
+Support: The lights should go solid green in a minute. Can you try loading a website now?
+Caller: It's working, the light is green and pages are loading. Thanks!
+Support: Glad that's sorted. Anything else before I let you go?
+Caller: No thanks, you've been great. Take care, bye.

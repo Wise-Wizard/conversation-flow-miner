@@ -1,0 +1,14 @@
+Rep: Thank you for calling SwiftNet broadband support, my name is Ravi. How can I help you today?
+Customer: Yeah hi, my internet's been down since this morning.
+Rep: No problem. For security, may I have your account number and date of birth please?
+Customer: My account number is 5582013 and my date of birth is the third of May.
+Rep: Thanks, I've verified the account. Can you tell me a bit more about what's happening?
+Customer: It was fine last night but this morning there's no connection at all.
+Rep: Let me run a quick line test on your connection, this will take about thirty seconds.
+Customer: No worries, I'll hold.
+Rep: The line looks stable, so let's power-cycle the router. Please unplug it, wait ten seconds, and plug it back in.
+Customer: Okay, I've unplugged it... and now I've plugged it back in.
+Rep: Give it a moment to reconnect, then let me know if you're back online.
+Customer: It's working, the light is green and pages are loading. Thanks!
+Rep: Happy to help. Anything further today?
+Customer: No that's all, thank you very much. Bye.

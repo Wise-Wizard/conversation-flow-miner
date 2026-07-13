@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "SwiftNet support, this is Meera. How can I help?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hi, my connection is really slow and keeps cutting off."
+  },
+  {
+    "speaker": "agent",
+    "text": "No problem. For security, may I have your account number and date of birth please?"
+  },
+  {
+    "speaker": "customer",
+    "text": "The postcode is EC1 7AB and it's under Sarah Thompson."
+  },
+  {
+    "speaker": "agent",
+    "text": "Great, you're verified. When did you first notice the problem?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Web pages just time out and video calls keep freezing."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'm going to check the line from our end now, please bear with me."
+  },
+  {
+    "speaker": "customer",
+    "text": "Alright, thanks."
+  },
+  {
+    "speaker": "agent",
+    "text": "The line looks stable, so let's power-cycle the router. Please unplug it, wait ten seconds, and plug it back in."
+  },
+  {
+    "speaker": "customer",
+    "text": "Right, I've switched it off and on again."
+  },
+  {
+    "speaker": "agent",
+    "text": "It should reconnect shortly \u2014 can you check if your devices can reach the internet now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect, connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Wonderful. Is there anything else I can help you with today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "That's all I needed, cheers. Bye bye."
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "domain": "Broadband / ISP technical support",
+  "main_flow": [
+    {
+      "id": "greeting",
+      "name": "Greeting & opening"
+    },
+    {
+      "id": "verify",
+      "name": "Verify identity / account"
+    },
+    {
+      "id": "describe_fault",
+      "name": "Describe the fault"
+    },
+    {
+      "id": "line_check",
+      "name": "Run line diagnostics"
+    },
+    {
+      "id": "reboot",
+      "name": "Guided router reboot"
+    },
+    {
+      "id": "resolution",
+      "name": "Confirm resolution"
+    },
+    {
+      "id": "close",
+      "name": "Wrap up & close"
+    }
+  ],
+  "edge_cases": [
+    {
+      "id": "billing_dispute",
+      "name": "Billing dispute"
+    },
+    {
+      "id": "cancellation",
+      "name": "Cancellation request"
+    },
+    {
+      "id": "house_move",
+      "name": "House move / relocation"
+    },
+    {
+      "id": "complaint_escalation",
+      "name": "Complaint escalation"
+    },
+    {
+      "id": "engineer_visit",
+      "name": "Engineer visit scheduling"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "call_01",
+      "file": "call_01.txt",
+      "edge": null
+    },
+    {
+      "id": "call_02",
+      "file": "call_02.txt",
+      "edge": null
+    },
+    {
+      "id": "call_03",
+      "file": "call_03.txt",
+      "edge": null
+    },
+    {
+      "id": "call_04",
+      "file": "call_04.txt",
+      "edge": "billing_dispute"
+    },
+    {
+      "id": "call_05",
+      "file": "call_05.json",
+      "edge": null
+    },
+    {
+      "id": "call_06",
+      "file": "call_06.txt",
+      "edge": null
+    },
+    {
+      "id": "call_07",
+      "file": "call_07.txt",
+      "edge": "cancellation"
+    },
+    {
+      "id": "call_08",
+      "file": "call_08.txt",
+      "edge": null
+    },
+    {
+      "id": "call_09",
+      "file": "call_09.txt",
+      "edge": null
+    },
+    {
+      "id": "call_10",
+      "file": "call_10.txt",
+      "edge": "house_move"
+    },
+    {
+      "id": "call_11",
+      "file": "call_11.txt",
+      "edge": null
+    },
+    {
+      "id": "call_12",
+      "file": "call_12.json",
+      "edge": null
+    },
+    {
+      "id": "call_13",
+      "file": "call_13.txt",
+      "edge": "complaint_escalation"
+    },
+    {
+      "id": "call_14",
+      "file": "call_14.txt",
+      "edge": null
+    },
+    {
+      "id": "call_15",
+      "file": "call_15.txt",
+      "edge": null
+    },
+    {
+      "id": "call_16",
+      "file": "call_16.txt",
+      "edge": "engineer_visit"
+    },
+    {
+      "id": "call_17",
+      "file": "call_17.txt",
+      "edge": null
+    },
+    {
+      "id": "call_18",
+      "file": "call_18.txt",
+      "edge": null
+    },
+    {
+      "id": "call_19",
+      "file": "call_19.txt",
+      "edge": "billing_dispute"
+    },
+    {
+      "id": "call_20",
+      "file": "call_20.txt",
+      "edge": null
+    },
+    {
+      "id": "call_21",
+      "file": "call_21.txt",
+      "edge": null
+    },
+    {
+      "id": "call_22",
+      "file": "call_22.txt",
+      "edge": "cancellation"
+    },
+    {
+      "id": "call_23",
+      "file": "call_23.txt",
+      "edge": null
+    },
+    {
+      "id": "call_24",
+      "file": "call_24.txt",
+      "edge": null
+    },
+    {
+      "id": "call_25",
+      "file": "call_25.txt",
+      "edge": "house_move"
+    },
+    {
+      "id": "call_26",
+      "file": "call_26.txt",
+      "edge": null
+    },
+    {
+      "id": "call_27",
+      "file": "call_27.txt",
+      "edge": null
+    },
+    {
+      "id": "call_28",
+      "file": "call_28.txt",
+      "edge": null
+    }
+  ],
+  "n_conversations": 28,
+  "n_edge_conversations": 8
+}

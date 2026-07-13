@@ -1,0 +1,16 @@
+Rep: Hello and thanks for calling SwiftNet, my name is Adam. How may I assist you today?
+Customer: Hi, my WiFi keeps dropping out and I can't get online.
+Rep: No problem. For security, may I have your account number and date of birth please?
+Customer: Yes, my account number is 4471902 and the postcode is BR3 4QT.
+Rep: Perfect, thank you. Can you describe exactly what you're seeing?
+Customer: Web pages just time out and video calls keep freezing.
+Customer: I think there's a fault with the line outside, can someone come and look?
+Rep: That's possible. I'll arrange for an engineer to inspect the external line. Would a morning or afternoon appointment suit you better?
+Rep: Let me check the status of your line and the exchange, one moment.
+Customer: No worries, I'll hold.
+Rep: I'd like you to restart the router — switch it off at the wall, count to twenty, then switch it back on.
+Customer: Right, I've switched it off and on again.
+Rep: Once the WiFi light is steady, try browsing and tell me if it works.
+Customer: Perfect, connection's back. Really appreciate it.
+Rep: Perfect. Was there anything else I could do for you?
+Customer: No that's all, thank you very much. Bye.

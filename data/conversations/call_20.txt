@@ -1,0 +1,14 @@
+Rep: Thanks for holding, you're through to SwiftNet support, Sam here. What seems to be the trouble?
+Customer: Hi there, my internet has completely stopped working.
+Rep: I'm sorry to hear that. Can I take your full name and the first line of your address to verify the account?
+Customer: Yes, my account number is 4471902 and the postcode is BR3 4QT.
+Rep: Perfect, thank you. Can you describe exactly what you're seeing?
+Customer: Web pages just time out and video calls keep freezing.
+Rep: Let me run a quick line test on your connection, this will take about thirty seconds.
+Customer: Okay, go ahead.
+Rep: I'd like you to restart the router — switch it off at the wall, count to twenty, then switch it back on.
+Customer: Okay, I've unplugged it... and now I've plugged it back in.
+Rep: The lights should go solid green in a minute. Can you try loading a website now?
+Customer: Brilliant, I'm back online. That did the trick.
+Rep: Happy to help. Anything further today?
+Customer: No thanks, you've been great. Take care, bye.

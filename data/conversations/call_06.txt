@@ -1,0 +1,14 @@
+Agent: Thank you for calling SwiftNet broadband support, my name is Ravi. How can I help you today?
+Caller: Hi, my WiFi keeps dropping out and I can't get online.
+Agent: No problem. For security, may I have your account number and date of birth please?
+Caller: Sure, it's under John Miller, 14 Ashwood Road.
+Agent: Lovely, verified. So tell me what the issue is exactly.
+Caller: It was fine last night but this morning there's no connection at all.
+Agent: I'll do a remote test on the line to see what's going on.
+Caller: Okay, go ahead.
+Agent: Let's reboot the hub. Pull the power cable out, wait thirty seconds, then reconnect it.
+Caller: Okay, I've unplugged it... and now I've plugged it back in.
+Agent: The lights should go solid green in a minute. Can you try loading a website now?
+Caller: Yes! It's working now, the page loaded straight away. Thank you so much.
+Agent: Perfect. Was there anything else I could do for you?
+Caller: That's all I needed, cheers. Bye bye.

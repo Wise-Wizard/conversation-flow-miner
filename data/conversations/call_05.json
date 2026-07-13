@@ -1,0 +1,58 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Thank you for calling SwiftNet broadband support, my name is Ravi. How can I help you today?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Hello, I'm having trouble with my broadband connection."
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me pull up your account. Could you give me your postcode and the name on the account?"
+  },
+  {
+    "speaker": "customer",
+    "text": "My account number is 5582013 and my date of birth is the third of May."
+  },
+  {
+    "speaker": "agent",
+    "text": "Perfect, thank you. Can you describe exactly what you're seeing?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Web pages just time out and video calls keep freezing."
+  },
+  {
+    "speaker": "agent",
+    "text": "I'll do a remote test on the line to see what's going on."
+  },
+  {
+    "speaker": "customer",
+    "text": "No worries, I'll hold."
+  },
+  {
+    "speaker": "agent",
+    "text": "The line looks stable, so let's power-cycle the router. Please unplug it, wait ten seconds, and plug it back in."
+  },
+  {
+    "speaker": "customer",
+    "text": "Okay, I've unplugged it... and now I've plugged it back in."
+  },
+  {
+    "speaker": "agent",
+    "text": "That should do it. Are you able to get online now?"
+  },
+  {
+    "speaker": "customer",
+    "text": "Perfect, connection's back. Really appreciate it."
+  },
+  {
+    "speaker": "agent",
+    "text": "Great to hear. Is there anything else you need?"
+  },
+  {
+    "speaker": "customer",
+    "text": "No, that's everything. Thanks for your help, goodbye."
+  }
+]
