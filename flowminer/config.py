@@ -33,9 +33,15 @@ class Settings(BaseSettings):
 
     # Pipeline knobs
     fm_main_min_fraction: float = 0.5   # intent must appear in >= this share of calls to be "main"
-    fm_cluster_distance: float = 0.35   # agglomerative cosine distance threshold
-    fm_dedup_similarity: float = 0.90   # merge clusters/edges above this cosine similarity
-    fm_redundancy_threshold: float = 0.92  # listed items must stay below this pairwise cosine
+    fm_dedup_similarity: float = 0.94   # merge near-duplicate clusters above this cosine sim
+    fm_redundancy_threshold: float = 0.94  # listed items must stay below this pairwise cosine
+    # "Same move" merge: fold paraphrase-splits of one once-per-call phase back
+    # together. Guarded by mutual-exclusivity across calls, so it only ever merges
+    # clusters that never co-occur. Thresholds differ because dense (Gemini) and
+    # sparse (TF-IDF) embeddings live on different similarity scales.
+    fm_same_move_sim_dense: float = 0.88
+    fm_same_move_sim_sparse: float = 0.18
+    fm_same_move_overlap_max: float = 0.2  # candidates must share < this fraction of calls
 
     # Paths
     fm_data_dir: Path = _PKG_ROOT / "data"
