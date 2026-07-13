@@ -7,9 +7,9 @@ venv/
 # Env / secrets
 .env
 
-# Data caches (regenerable)
+# Volatile caches (regenerable). Note: data/analysis.json and data/transcripts/
+# are committed on purpose so the demo runs with zero API quota.
 data/cache/
-data/*.db
 *.db-shm
 *.db-wal
 

@@ -43,9 +43,20 @@ def test_edge_coverage_against_offpath():
 
 
 def test_redundancy_score():
-    v = np.array([[1, 0, 0], [0, 1, 0], [0.99, 0.01, 0]], dtype=np.float32)
-    score = redundancy_score(v)
-    assert score > 0.98  # rows 0 and 2 nearly identical
+    # two near-duplicate listings share most tokens -> high score
+    dup = redundancy_score([
+        "please restart the router now",
+        "please restart the router again now",
+        "thanks for calling support today",
+    ])
+    assert dup > 0.6
+    # distinct listings share few tokens -> low score
+    distinct = redundancy_score([
+        "please restart the router",
+        "your account is now verified",
+        "goodbye and take care",
+    ])
+    assert distinct < 0.3
 
 
 def test_grounding_detects_fabrication():

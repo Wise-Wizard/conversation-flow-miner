@@ -60,18 +60,30 @@ def edge_coverage_against_offpath(
     return round(represented / len(off), 4)
 
 
-def redundancy_score(representative_vectors: np.ndarray) -> float:
-    """Max pairwise cosine similarity among listed items (lower is better)."""
-    n = representative_vectors.shape[0]
-    if n < 2:
-        return 0.0
-    v = representative_vectors
-    norms = np.linalg.norm(v, axis=1, keepdims=True)
-    norms[norms == 0] = 1.0
-    v = v / norms
-    sims = v @ v.T
-    np.fill_diagonal(sims, -1.0)
-    return round(float(sims.max()), 4)
+def _tokens(text: str) -> set[str]:
+    import re
+    return {w for w in re.findall(r"[a-z0-9']+", text.lower()) if len(w) > 2}
+
+
+def redundancy_score(item_texts: list[str]) -> float:
+    """Max pairwise token Jaccard among the *displayed* items (lower is better).
+
+    Lexical rather than embedding-based on purpose: same-domain utterances all sit
+    close in embedding space (~0.9 cosine) regardless of duplication, so cosine
+    can't tell "different step" from "duplicate". Token overlap does — two truly
+    duplicate listings share most words; distinct steps/edges do not. This is the
+    honest read on success criterion #3.
+    """
+    toks = [_tokens(t) for t in item_texts]
+    best = 0.0
+    for i in range(len(toks)):
+        for j in range(i + 1, len(toks)):
+            a, b = toks[i], toks[j]
+            if not a or not b:
+                continue
+            jac = len(a & b) / len(a | b)
+            best = max(best, jac)
+    return round(best, 4)
 
 
 def _grounded(quote: str, prov: Provenance | None, convs: dict[str, Conversation]) -> bool:

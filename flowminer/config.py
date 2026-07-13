@@ -34,7 +34,7 @@ class Settings(BaseSettings):
     # Pipeline knobs
     fm_main_min_fraction: float = 0.5   # intent must appear in >= this share of calls to be "main"
     fm_dedup_similarity: float = 0.94   # merge near-duplicate clusters above this cosine sim
-    fm_redundancy_threshold: float = 0.94  # listed items must stay below this pairwise cosine
+    fm_redundancy_threshold: float = 0.6   # listed items must stay below this token-Jaccard
     # "Same move" merge: fold paraphrase-splits of one once-per-call phase back
     # together. Guarded by mutual-exclusivity across calls, so it only ever merges
     # clusters that never co-occur. Thresholds differ because dense (Gemini) and
@@ -56,15 +56,17 @@ class Settings(BaseSettings):
 
     @property
     def analysis_cache_path(self) -> Path:
-        return self.cache_dir / "analysis.json"
+        # committed: lets the demo serve the sample result with zero quota
+        return self.fm_data_dir / "analysis.json"
 
     @property
     def embed_cache_path(self) -> Path:
-        return self.cache_dir / "embeddings.json"
+        return self.cache_dir / "embeddings.json"  # volatile, gitignored
 
     @property
     def transcript_cache_dir(self) -> Path:
-        return self.cache_dir / "transcripts"
+        # committed: audio demo works without re-transcribing
+        return self.fm_data_dir / "transcripts"
 
     @property
     def llm_cache_path(self) -> Path:
@@ -76,7 +78,7 @@ class Settings(BaseSettings):
 
     def ensure_dirs(self) -> None:
         for d in (self.fm_data_dir, self.conversations_dir, self.cache_dir,
-                  self.transcript_cache_dir):
+                  self.transcript_cache_dir, self.fm_data_dir / "conversations" / "audio"):
             d.mkdir(parents=True, exist_ok=True)
 
 
