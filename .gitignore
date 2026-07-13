@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env / secrets
+.env
+
+# Data caches (regenerable)
+data/cache/
+data/*.db
+*.db-shm
+*.db-wal
+
+# OS
+.DS_Store
