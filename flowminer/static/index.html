@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversation Flow Miner</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%97%86%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">◆</div>
+      <div>
+        <h1>Conversation Flow Miner</h1>
+        <p class="tagline">Discover the dominant call flow &amp; edge cases from support conversations</p>
+      </div>
+    </div>
+    <a class="ghost-link" href="https://ai.google.dev/" target="_blank" rel="noopener">Powered by Gemini</a>
+  </header>
+
+  <main>
+    <!-- Control panel -->
+    <section class="panel controls" id="controls">
+      <div class="control-row">
+        <div class="uploader" id="dropzone">
+          <input type="file" id="fileInput" multiple hidden
+                 accept=".txt,.json,.csv,.log,.wav,.mp3,.m4a,.ogg,.flac" />
+          <div class="uploader-inner">
+            <div class="up-icon">⬆</div>
+            <p><strong>Drop conversation files here</strong> or <button class="link" id="browseBtn" type="button">browse</button></p>
+            <p class="hint">Audio (.wav/.mp3) or text (.txt/.json/.csv). 10–50 files recommended.</p>
+            <ul class="filelist" id="filelist"></ul>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn primary" id="analyzeBtn" disabled>Analyze uploads</button>
+          <div class="or">or</div>
+          <button class="btn secondary" id="sampleBtn">Load sample dataset</button>
+          <p class="hint sample-hint">28 broadband/ISP support calls, pre-analyzed. Instant, zero API usage.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Status / loading -->
+    <div id="status" class="status" hidden></div>
+
+    <!-- Results -->
+    <section id="results" hidden>
+      <!-- Metrics -->
+      <div class="section-head">
+        <h2>Success metrics</h2>
+        <span class="subtle" id="datasetSummary"></span>
+      </div>
+      <div class="metrics" id="metrics"></div>
+
+      <!-- Main flow -->
+      <div class="section-head">
+        <h2>Main conversation flow</h2>
+        <span class="subtle" id="flowSummary"></span>
+      </div>
+      <ol class="flow" id="flow"></ol>
+
+      <!-- Edge cases -->
+      <div class="section-head">
+        <h2>Edge cases <span class="subtle">— off the main flow</span></h2>
+        <span class="subtle" id="edgeSummary"></span>
+      </div>
+      <div class="edges" id="edges"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Extractive by design — every quote is a real turn from a real call, traceable to its source.</span>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
